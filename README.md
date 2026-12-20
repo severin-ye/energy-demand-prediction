@@ -339,7 +339,7 @@ A: Use `--n-samples` parameter to limit the number of samples.
 
 ## License
 
-This project is for academic research and learning purposes only.
+Severin Ye's original code is available under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). This source-available license permits commercial use except by Anthropic and other excluded parties. Third-party material retains its original terms. The source paper and datasets retain their original terms.
 
 ## Contact
 
@@ -385,12 +385,6 @@ Welcome to submit Issues or Pull Requests if you have questions or suggestions.
 ## References
 
 Gatum Erlangga, Sung-Bae Cho. *Causally explainable artificial intelligence on deep learning model for energy demand prediction*. Engineering Applications of Artificial Intelligence, Volume 162, 2025.
-
-
-
-## License
-
-MIT License
 
 ## Author
 
